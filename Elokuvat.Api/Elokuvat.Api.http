@@ -1,0 +1,6 @@
+@Elokuvat.Api_HostAddress = http://localhost:5229
+
+GET {{Elokuvat.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
