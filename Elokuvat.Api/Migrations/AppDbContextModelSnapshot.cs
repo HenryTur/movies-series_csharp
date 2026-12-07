@@ -75,6 +75,33 @@ namespace Elokuvat.Api.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Genres");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Draama"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Komedia"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Toiminta"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Scifi"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Kauhu"
+                        });
                 });
 
             modelBuilder.Entity("Elokuvat.Api.Models.Review", b =>
