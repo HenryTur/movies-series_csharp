@@ -8,6 +8,7 @@ using Elokuvat.Api.Exceptions;
 using Elokuvat.Api.Authorization;
 using Microsoft.AspNetCore.Authorization;
 using Elokuvat.Api.Models;
+using Elokuvat.Api.Services.Rating;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -55,6 +56,14 @@ builder.Services.AddAuthorization(o =>
     o.AddPolicy(Policies.OwnerOrAdmin, p => p.AddRequirements(new OwnerOrAdminRequirement()));
     o.AddPolicy(Policies.CanReview, p => p.AddRequirements(new CanReviewRequirement()));
 });
+
+builder.Services.AddScoped<IRatingService, RatingService>();
+
+var calculator = builder.Configuration["Rating:Calculator"];
+if (calculator == "Simple")
+    builder.Services.AddSingleton<IRatingCalculator, SimpleAverageCalculator>();
+else
+    builder.Services.AddSingleton<IRatingCalculator, WeightedAverageCalculator>();
 
 builder.Services.AddScoped<IAuthorizationHandler, OwnerOrAdminHandler>();
 builder.Services.AddScoped<IAuthorizationHandler, CanReviewHandler>();
