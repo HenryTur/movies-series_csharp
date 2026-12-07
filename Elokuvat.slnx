@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Elokuvat.Api/Elokuvat.Api.csproj" />
+  <Project Path="Elokuvat.Tests/Elokuvat.Tests.csproj" />
 </Solution>
