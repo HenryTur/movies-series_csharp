@@ -5,6 +5,9 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using Elokuvat.Api.Exceptions;
+using Elokuvat.Api.Authorization;
+using Microsoft.AspNetCore.Authorization;
+using Elokuvat.Api.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -47,9 +50,35 @@ builder.Services
         };
     });
 
-builder.Services.AddAuthorization();
+builder.Services.AddAuthorization(o =>
+{
+    o.AddPolicy(Policies.OwnerOrAdmin, p => p.AddRequirements(new OwnerOrAdminRequirement()));
+    o.AddPolicy(Policies.CanReview, p => p.AddRequirements(new CanReviewRequirement()));
+});
+
+builder.Services.AddScoped<IAuthorizationHandler, OwnerOrAdminHandler>();
+builder.Services.AddScoped<IAuthorizationHandler, CanReviewHandler>();
+builder.Services.AddScoped<IWatchlistService, WatchlistService>();
 
 var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    var adminPassword = app.Configuration["Seed:AdminPassword"];
+
+    if (!string.IsNullOrEmpty(adminPassword) && !db.Users.Any(u => u.Role == "Admin"))
+    {
+        db.Users.Add(new User
+        {
+            Username = "admin",
+            Email = "admin@example.com",
+            PasswordHash = BCrypt.Net.BCrypt.HashPassword(adminPassword),
+            Role = "Admin"
+        });
+        db.SaveChanges();
+    }
+}
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

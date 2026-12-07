@@ -1,12 +1,15 @@
+using System.Security.Claims;
+using Elokuvat.Api.Authorization;
 using Elokuvat.Api.Data;
 using Elokuvat.Api.Dtos;
 using Elokuvat.Api.Exceptions;
 using Elokuvat.Api.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 
 namespace Elokuvat.Api.Services;
 
-public class TitleService(AppDbContext db) : ITitleService
+public class TitleService(AppDbContext db, IAuthorizationService authz) : ITitleService
 {
     public async Task<IReadOnlyList<TitleListItem>> GetAllAsync() =>
         // Projektio: yksi SQL-kysely, arvostelumäärä lasketaan kannassa, ei N+1:tä
@@ -69,4 +72,17 @@ public class TitleService(AppDbContext db) : ITitleService
         t.Episodes.OrderBy(e => e.SeasonNumber).ThenBy(e => e.EpisodeNumber)
             .Select(e => new EpisodeDto(e.Id, e.SeasonNumber, e.EpisodeNumber, e.Name, e.RuntimeMinutes)).ToList(),
         t.Roles.Select(r => new CastDto(r.ActorId, r.Actor.Name, r.CharacterName)).ToList());
+
+    public async Task DeleteAsync(int id, ClaimsPrincipal user)
+    {
+        var title = await db.Titles.FindAsync(id)
+            ?? throw new NotFoundException("Teosta ei löytynyt.");
+
+        var result = await authz.AuthorizeAsync(user, title, Policies.OwnerOrAdmin);
+        if (!result.Succeeded)
+            throw new ForbiddenException("Vain teoksen lisääjä tai ylläpitäjä voi poistaa teoksen.");
+
+        db.Titles.Remove(title);
+        await db.SaveChangesAsync();
+    }
 }

@@ -29,4 +29,12 @@ public class TitlesController(ITitleService titles, IEpisodeService episodes) : 
     [HttpPost("{id:int}/episodes")]
     public async Task<ActionResult<EpisodeDto>> AddEpisode(int id, CreateEpisodeRequest request)
         => Ok(await episodes.AddAsync(id, request));
+
+    [Authorize]
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        await titles.DeleteAsync(id, User);
+        return NoContent();
+    }
 }

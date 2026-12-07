@@ -1,6 +1,8 @@
+using Elokuvat.Api.Authorization;
+
 namespace Elokuvat.Api.Models;
 
-public class Review
+public class Review : IOwnedResource
 {
     public int Id { get; set; }
     public int Rating { get; set; }            // 1-5
@@ -12,4 +14,6 @@ public class Review
 
     public int TitleId { get; set; }
     public Title Title { get; set; } = null!;
+
+    int IOwnedResource.OwnerId => UserId;
 }

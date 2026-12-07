@@ -1,6 +1,6 @@
 using System.Security.Claims;
 
-namespace Elokuvat.Api.Controllers;
+namespace Elokuvat.Api.Services;
 
 public static class ClaimsExtensions
 {

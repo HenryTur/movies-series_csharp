@@ -16,5 +16,19 @@ public class ReviewsController(IReviewService reviews) : ControllerBase
     [Authorize]
     [HttpPost]
     public async Task<ActionResult<ReviewDto>> Create(int titleId, CreateReviewRequest request)
-        => Ok(await reviews.CreateAsync(titleId, User.GetUserId(), request));
+        => Ok(await reviews.CreateAsync(titleId, User, request));
+
+    // Alkukauttaviiva ohittaa luokan Route-osan
+    [Authorize]
+    [HttpPut("/api/reviews/{id:int}")]
+    public async Task<ActionResult<ReviewDto>> Update(int id, CreateReviewRequest request)
+        => Ok(await reviews.UpdateAsync(id, User, request));
+
+    [Authorize]
+    [HttpDelete("/api/reviews/{id:int}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        await reviews.DeleteAsync(id, User);
+        return NoContent();
+    }
 }

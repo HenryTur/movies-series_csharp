@@ -1,6 +1,8 @@
+using Elokuvat.Api.Authorization;
+
 namespace Elokuvat.Api.Models;
 
-public class Title
+public class Title : IOwnedResource
 {
     public int Id { get; set; }
     public string Name { get; set; } = string.Empty;
@@ -15,4 +17,6 @@ public class Title
     public ICollection<Review> Reviews { get; set; } = new List<Review>();         // 1:n
     public ICollection<Genre> Genres { get; set; } = new List<Genre>();            // n:m ilman välimallia
     public ICollection<Role> Roles { get; set; } = new List<Role>();               // n:m välimallilla
+
+    int IOwnedResource.OwnerId => CreatedByUserId;
 }
