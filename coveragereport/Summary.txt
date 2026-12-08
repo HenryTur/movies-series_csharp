@@ -1,55 +1,54 @@
 Summary
-  Generated on: 7.12.2026 - 23.46.16
-  Coverage date: 7.12.2026 - 23.44.18
+  Generated on: 8.12.2026 - 18.50.38
+  Coverage date: 8.12.2026 - 18.48.06
   Parser: Cobertura
   Assemblies: 1
-  Classes: 55
-  Files: 39
-  Line coverage: 25.4%
-  Covered lines: 246
-  Uncovered lines: 719
-  Coverable lines: 965
-  Total lines: 1758
-  Branch coverage: 13.2% (41 of 310)
-  Covered branches: 41
-  Total branches: 310
-  Method coverage: 44.1% (86 of 195)
-  Full method coverage: 43.5% (85 of 195)
-  Covered methods: 86
-  Fully covered methods: 85
-  Total methods: 195
+  Classes: 50
+  Files: 35
+  Line coverage: 80.6%
+  Covered lines: 396
+  Uncovered lines: 95
+  Coverable lines: 491
+  Total lines: 1007
+  Branch coverage: 85.4% (82 of 96)
+  Covered branches: 82
+  Total branches: 96
+  Method coverage: 75.4% (123 of 163)
+  Full method coverage: 74.8% (122 of 163)
+  Covered methods: 123
+  Fully covered methods: 122
+  Total methods: 163
 
-Elokuvat.Api                                               25.4%
-  Elokuvat.Api.Authorization.CanReviewHandler                 0%
-  Elokuvat.Api.Authorization.OwnerOrAdminHandler              0%
+Elokuvat.Api                                               80.6%
+  Elokuvat.Api.Authorization.CanReviewHandler               100%
+  Elokuvat.Api.Authorization.OwnerOrAdminHandler            100%
   Elokuvat.Api.Controllers.AuthController                     0%
   Elokuvat.Api.Controllers.RatingController                 100%
   Elokuvat.Api.Controllers.ReviewsController                 75%
   Elokuvat.Api.Controllers.TitlesController                   0%
   Elokuvat.Api.Controllers.WatchlistController                0%
-  Elokuvat.Api.Controllers.WeatherForecastController          0%
-  Elokuvat.Api.Data.AppDbContext                           95.3%
+  Elokuvat.Api.Data.AppDbContext                           96.8%
   Elokuvat.Api.Dtos.AddWatchlistRequest                       0%
-  Elokuvat.Api.Dtos.AuthResponse                              0%
+  Elokuvat.Api.Dtos.AuthResponse                            100%
   Elokuvat.Api.Dtos.CastDto                                   0%
   Elokuvat.Api.Dtos.CreateEpisodeRequest                    100%
   Elokuvat.Api.Dtos.CreateReviewRequest                     100%
   Elokuvat.Api.Dtos.CreateTitleRequest                      100%
   Elokuvat.Api.Dtos.EpisodeDto                              100%
-  Elokuvat.Api.Dtos.LoginRequest                              0%
+  Elokuvat.Api.Dtos.LoginRequest                            100%
   Elokuvat.Api.Dtos.RatingDto                               100%
-  Elokuvat.Api.Dtos.RegisterRequest                           0%
+  Elokuvat.Api.Dtos.RegisterRequest                         100%
   Elokuvat.Api.Dtos.ReviewDto                               100%
   Elokuvat.Api.Dtos.TitleDetail                             100%
   Elokuvat.Api.Dtos.TitleListItem                             0%
   Elokuvat.Api.Dtos.UpdateWatchStatusRequest                  0%
-  Elokuvat.Api.Dtos.WatchlistItemDto                          0%
+  Elokuvat.Api.Dtos.WatchlistItemDto                        100%
   Elokuvat.Api.Exceptions.AppException                      100%
   Elokuvat.Api.Exceptions.BusinessRuleException             100%
   Elokuvat.Api.Exceptions.ConflictException                 100%
   Elokuvat.Api.Exceptions.ForbiddenException                100%
-  Elokuvat.Api.Exceptions.GlobalExceptionHandler              0%
-  Elokuvat.Api.Exceptions.InvalidCredentialsException         0%
+  Elokuvat.Api.Exceptions.GlobalExceptionHandler            100%
+  Elokuvat.Api.Exceptions.InvalidCredentialsException       100%
   Elokuvat.Api.Exceptions.NotFoundException                 100%
   Elokuvat.Api.Models.Actor                                   0%
   Elokuvat.Api.Models.Episode                               100%
@@ -58,20 +57,16 @@ Elokuvat.Api                                               25.4%
   Elokuvat.Api.Models.Role                                    0%
   Elokuvat.Api.Models.Title                                91.6%
   Elokuvat.Api.Models.User                                  100%
-  Elokuvat.Api.Models.WatchlistItem                           0%
-  Elokuvat.Api.Services.AuthService                           0%
+  Elokuvat.Api.Models.WatchlistItem                        85.7%
+  Elokuvat.Api.Services.AuthService                         100%
   Elokuvat.Api.Services.ClaimsExtensions                    100%
   Elokuvat.Api.Services.EpisodeService                      100%
-  Elokuvat.Api.Services.JwtOptions                            0%
+  Elokuvat.Api.Services.JwtOptions                          100%
   Elokuvat.Api.Services.Rating.RatingEntry                  100%
   Elokuvat.Api.Services.Rating.SimpleAverageCalculator      100%
   Elokuvat.Api.Services.Rating.WeightedAverageCalculator    100%
   Elokuvat.Api.Services.RatingService                         0%
   Elokuvat.Api.Services.ReviewService                      66.1%
   Elokuvat.Api.Services.TitleService                       71.4%
-  Elokuvat.Api.Services.TokenService                          0%
-  Elokuvat.Api.Services.WatchlistService                      0%
-  Elokuvat.Api.WeatherForecast                                0%
-  Microsoft.AspNetCore.OpenApi.Generated                      0%
-  Program                                                     0%
-  System.Runtime.CompilerServices                             0%
+  Elokuvat.Api.Services.TokenService                        100%
+  Elokuvat.Api.Services.WatchlistService                    100%

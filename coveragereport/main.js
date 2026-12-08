@@ -290,36 +290,35 @@ var assemblies = [
   {
     "name": "Elokuvat.Api",
     "classes": [
-      { "name": "Elokuvat.Api.Authorization.CanReviewHandler", "rp": "Elokuvat.Api_CanReviewHandler.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 31, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Authorization.OwnerOrAdminHandler", "rp": "Elokuvat.Api_OwnerOrAdminHandler.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 23, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Authorization.CanReviewHandler", "rp": "Elokuvat.Api_CanReviewHandler.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 31, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Authorization.OwnerOrAdminHandler", "rp": "Elokuvat.Api_OwnerOrAdminHandler.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 23, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Controllers.AuthController", "rp": "Elokuvat.Api_AuthController.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 30, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Controllers.RatingController", "rp": "Elokuvat.Api_RatingController.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 14, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Controllers.ReviewsController", "rp": "Elokuvat.Api_ReviewsController.html", "cl": 6, "ucl": 2, "cal": 8, "tl": 34, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Controllers.TitlesController", "rp": "Elokuvat.Api_TitlesController.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 40, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Controllers.WatchlistController", "rp": "Elokuvat.Api_WatchlistController.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 31, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Controllers.WeatherForecastController", "rp": "Elokuvat.Api_WeatherForecastController.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 25, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Data.AppDbContext", "rp": "Elokuvat.Api_AppDbContext.html", "cl": 61, "ucl": 3, "cal": 64, "tl": 82, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Data.AppDbContext", "rp": "Elokuvat.Api_AppDbContext.html", "cl": 62, "ucl": 2, "cal": 64, "tl": 82, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.AddWatchlistRequest", "rp": "Elokuvat.Api_AddWatchlistRequest.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Dtos.AuthResponse", "rp": "Elokuvat.Api_AuthResponse.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Dtos.AuthResponse", "rp": "Elokuvat.Api_AuthResponse.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.CastDto", "rp": "Elokuvat.Api_CastDto.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.CreateEpisodeRequest", "rp": "Elokuvat.Api_CreateEpisodeRequest.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.CreateReviewRequest", "rp": "Elokuvat.Api_CreateReviewRequest.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.CreateTitleRequest", "rp": "Elokuvat.Api_CreateTitleRequest.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.EpisodeDto", "rp": "Elokuvat.Api_EpisodeDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Dtos.LoginRequest", "rp": "Elokuvat.Api_LoginRequest.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Dtos.LoginRequest", "rp": "Elokuvat.Api_LoginRequest.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.RatingDto", "rp": "Elokuvat.Api_RatingDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 3, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Dtos.RegisterRequest", "rp": "Elokuvat.Api_RegisterRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Dtos.RegisterRequest", "rp": "Elokuvat.Api_RegisterRequest.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.ReviewDto", "rp": "Elokuvat.Api_ReviewDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.TitleDetail", "rp": "Elokuvat.Api_TitleDetail.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.TitleListItem", "rp": "Elokuvat.Api_TitleListItem.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Dtos.UpdateWatchStatusRequest", "rp": "Elokuvat.Api_UpdateWatchStatusRequest.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Dtos.WatchlistItemDto", "rp": "Elokuvat.Api_WatchlistItemDto.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Dtos.WatchlistItemDto", "rp": "Elokuvat.Api_WatchlistItemDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Exceptions.AppException", "rp": "Elokuvat.Api_AppException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Exceptions.BusinessRuleException", "rp": "Elokuvat.Api_BusinessRuleException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Exceptions.ConflictException", "rp": "Elokuvat.Api_ConflictException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Exceptions.ForbiddenException", "rp": "Elokuvat.Api_ForbiddenException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Exceptions.GlobalExceptionHandler", "rp": "Elokuvat.Api_GlobalExceptionHandler.html", "cl": 0, "ucl": 25, "cal": 25, "tl": 38, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Exceptions.InvalidCredentialsException", "rp": "Elokuvat.Api_InvalidCredentialsException.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Exceptions.GlobalExceptionHandler", "rp": "Elokuvat.Api_GlobalExceptionHandler.html", "cl": 25, "ucl": 0, "cal": 25, "tl": 38, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Exceptions.InvalidCredentialsException", "rp": "Elokuvat.Api_InvalidCredentialsException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Exceptions.NotFoundException", "rp": "Elokuvat.Api_NotFoundException.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Models.Actor", "rp": "Elokuvat.Api_Actor.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Models.Episode", "rp": "Elokuvat.Api_Episode.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -328,23 +327,19 @@ var assemblies = [
       { "name": "Elokuvat.Api.Models.Role", "rp": "Elokuvat.Api_Role.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Models.Title", "rp": "Elokuvat.Api_Title.html", "cl": 11, "ucl": 1, "cal": 12, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Models.User", "rp": "Elokuvat.Api_User.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Models.WatchlistItem", "rp": "Elokuvat.Api_WatchlistItem.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Services.AuthService", "rp": "Elokuvat.Api_AuthService.html", "cl": 0, "ucl": 27, "cal": 27, "tl": 48, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Models.WatchlistItem", "rp": "Elokuvat.Api_WatchlistItem.html", "cl": 6, "ucl": 1, "cal": 7, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Services.AuthService", "rp": "Elokuvat.Api_AuthService.html", "cl": 27, "ucl": 0, "cal": 27, "tl": 48, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.ClaimsExtensions", "rp": "Elokuvat.Api_ClaimsExtensions.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.EpisodeService", "rp": "Elokuvat.Api_EpisodeService.html", "cl": 25, "ucl": 0, "cal": 25, "tl": 42, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Services.JwtOptions", "rp": "Elokuvat.Api_JwtOptions.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Services.JwtOptions", "rp": "Elokuvat.Api_JwtOptions.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.Rating.RatingEntry", "rp": "Elokuvat.Api_RatingEntry.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.Rating.SimpleAverageCalculator", "rp": "Elokuvat.Api_SimpleAverageCalculator.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 12, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.Rating.WeightedAverageCalculator", "rp": "Elokuvat.Api_WeightedAverageCalculator.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 22, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.RatingService", "rp": "Elokuvat.Api_RatingService.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 25, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.ReviewService", "rp": "Elokuvat.Api_ReviewService.html", "cl": 39, "ucl": 20, "cal": 59, "tl": 99, "cb": 16, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Elokuvat.Api.Services.TitleService", "rp": "Elokuvat.Api_TitleService.html", "cl": 40, "ucl": 16, "cal": 56, "tl": 88, "cb": 13, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Services.TokenService", "rp": "Elokuvat.Api_TokenService.html", "cl": 0, "ucl": 20, "cal": 20, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.Services.WatchlistService", "rp": "Elokuvat.Api_WatchlistService.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 70, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Elokuvat.Api.WeatherForecast", "rp": "Elokuvat.Api_WeatherForecast.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Microsoft.AspNetCore.OpenApi.Generated", "rp": "Elokuvat.Api_Generated.html", "cl": 0, "ucl": 381, "cal": 381, "tl": 606, "cb": 0, "tb": 206, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Program", "rp": "Elokuvat.Api_Program.html", "cl": 0, "ucl": 73, "cal": 73, "tl": 108, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "System.Runtime.CompilerServices", "rp": "Elokuvat.Api_CompilerServices.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Services.TokenService", "rp": "Elokuvat.Api_TokenService.html", "cl": 20, "ucl": 0, "cal": 20, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Elokuvat.Api.Services.WatchlistService", "rp": "Elokuvat.Api_WatchlistService.html", "cl": 39, "ucl": 0, "cal": 39, "tl": 70, "cb": 11, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
     ]},
 ];
 
@@ -353,71 +348,9 @@ var metrics = [{ "name": "Crap Score", "abbreviation": "crp", "explanationUrl": 
 var historicCoverageExecutionTimes = [];
 
 var riskHotspotMetrics = [
-      { "name": "Crap Score", "explanationUrl": "https://googletesting.blogspot.de/2011/02/this-code-is-crap.html" },
-      { "name": "Cyclomatic complexity", "explanationUrl": "https://en.wikipedia.org/wiki/Cyclomatic_complexity" },
 ];
 
 var riskHotspots = [
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "TransformAsync(Microsoft.OpenApi.OpenApiOperation,Microsoft.AspNetCore.OpenApi.OpenApiOperationTransformerContext,System.Threading.CancellationToken)", "methodShortName": "TransformAsync(...)", "fileIndex": 0, "line": 345,
-    "metrics": [
-      { "value": 8930, "exceeded": true },
-      { "value": 94, "exceeded": true },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "TransformAsync(Microsoft.OpenApi.OpenApiSchema,Microsoft.AspNetCore.OpenApi.OpenApiSchemaTransformerContext,System.Threading.CancellationToken)", "methodShortName": "TransformAsync(...)", "fileIndex": 0, "line": 511,
-    "metrics": [
-      { "value": 1190, "exceeded": true },
-      { "value": 34, "exceeded": true },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "GetTypeDocId(System.Type,System.Boolean,System.Boolean)", "methodShortName": "GetTypeDocId(...)", "fileIndex": 0, "line": 238,
-    "metrics": [
-      { "value": 812, "exceeded": true },
-      { "value": 28, "exceeded": true },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "CreateDocumentationId(System.Reflection.MethodInfo)", "methodShortName": "CreateDocumentationId(...)", "fileIndex": 0, "line": 168,
-    "metrics": [
-      { "value": 342, "exceeded": true },
-      { "value": 18, "exceeded": true },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Elokuvat.Api.Exceptions.GlobalExceptionHandler", "reportPath": "Elokuvat.Api_GlobalExceptionHandler.html", "methodName": "TryHandleAsync()", "methodShortName": "TryHandleAsync()", "fileIndex": 0, "line": 10,
-    "metrics": [
-      { "value": 156, "exceeded": true },
-      { "value": 12, "exceeded": false },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "CreateDocumentationId(System.Reflection.PropertyInfo)", "methodShortName": "CreateDocumentationId(...)", "fileIndex": 0, "line": 100,
-    "metrics": [
-      { "value": 110, "exceeded": true },
-      { "value": 10, "exceeded": false },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Program", "reportPath": "Elokuvat.Api_Program.html", "methodName": "\u003CMain\u003E$(System.String[])", "methodShortName": "\u003CMain\u003E$(...)", "fileIndex": 0, "line": 13,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Elokuvat.Api.Authorization.OwnerOrAdminHandler", "reportPath": "Elokuvat.Api_OwnerOrAdminHandler.html", "methodName": "HandleRequirementAsync(Microsoft.AspNetCore.Authorization.AuthorizationHandlerContext,Elokuvat.Api.Authorization.OwnerOrAdminRequirement,Elokuvat.Api.Authorization.IOwnedResource)", "methodShortName": "HandleRequirementAsync(...)", "fileIndex": 0, "line": 14,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "NormalizeDocId(System.String)", "methodShortName": "NormalizeDocId(...)", "fileIndex": 0, "line": 320,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
-  {
-    "assembly": "Elokuvat.Api", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "Elokuvat.Api_Generated.html", "methodName": "UnwrapOpenApiParameter(Microsoft.OpenApi.IOpenApiParameter)", "methodShortName": "UnwrapOpenApiParameter(...)", "fileIndex": 0, "line": 484,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
 ];
 
 var branchCoverageAvailable = true;
