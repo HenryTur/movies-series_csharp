@@ -5,8 +5,9 @@ namespace Elokuvat.Api.Services;
 
 public interface ITitleService
 {
-    Task<IReadOnlyList<TitleListItem>> GetAllAsync();
+    Task<PagedResult<TitleListItem>> GetAllAsync(TitleQuery query);
     Task<TitleDetail> GetByIdAsync(int id);
     Task<TitleDetail> CreateAsync(CreateTitleRequest request, int userId);
+    Task<TitleDetail> UpdateAsync(int id, CreateTitleRequest request, ClaimsPrincipal user);
     Task DeleteAsync(int id, ClaimsPrincipal user);
 }

@@ -101,6 +101,16 @@ namespace Elokuvat.Api.Migrations
                         {
                             Id = 5,
                             Name = "Kauhu"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Fantasia"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Name = "Seikkailu"
                         });
                 });
 

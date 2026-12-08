@@ -77,6 +77,8 @@ public class AppDbContext : DbContext
             new Genre { Id = 2, Name = "Komedia" },
             new Genre { Id = 3, Name = "Toiminta" },
             new Genre { Id = 4, Name = "Scifi" },
-            new Genre { Id = 5, Name = "Kauhu" });
+            new Genre { Id = 5, Name = "Kauhu" },
+            new Genre { Id = 6, Name = "Fantasia" },
+            new Genre { Id = 7, Name = "Seikkailu" });
     }
 }

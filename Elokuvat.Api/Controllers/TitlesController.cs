@@ -10,8 +10,8 @@ namespace Elokuvat.Api.Controllers;
 public class TitlesController(ITitleService titles, IEpisodeService episodes, ICastService cast) : ControllerBase
 {
     [HttpGet]
-    public async Task<ActionResult<IReadOnlyList<TitleListItem>>> GetAll()
-        => Ok(await titles.GetAllAsync());
+    public async Task<ActionResult<PagedResult<TitleListItem>>> GetAll([FromQuery] TitleQuery query)
+        => Ok(await titles.GetAllAsync(query));
 
     [HttpGet("{id:int}")]
     public async Task<ActionResult<TitleDetail>> GetById(int id)
@@ -50,4 +50,9 @@ public class TitlesController(ITitleService titles, IEpisodeService episodes, IC
         await cast.RemoveAsync(id, actorId, User);
         return NoContent();
     }
+
+    [Authorize]
+    [HttpPut("{id:int}")]
+    public async Task<ActionResult<TitleDetail>> Update(int id, CreateTitleRequest request)
+        => Ok(await titles.UpdateAsync(id, request, User));
 }
