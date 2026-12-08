@@ -1,17 +1,24 @@
+using System.Security.Claims;
+using Elokuvat.Api.Authorization;
 using Elokuvat.Api.Data;
 using Elokuvat.Api.Dtos;
 using Elokuvat.Api.Exceptions;
 using Elokuvat.Api.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 
 namespace Elokuvat.Api.Services;
 
-public class EpisodeService(AppDbContext db) : IEpisodeService
+public class EpisodeService(AppDbContext db, IAuthorizationService authz) : IEpisodeService
 {
-    public async Task<EpisodeDto> AddAsync(int titleId, CreateEpisodeRequest request)
+    public async Task<EpisodeDto> AddAsync(int titleId, CreateEpisodeRequest request, ClaimsPrincipal user)
     {
         var title = await db.Titles.FindAsync(titleId)
             ?? throw new NotFoundException("Teosta ei löytynyt.");
+
+        var auth = await authz.AuthorizeAsync(user, title, Policies.OwnerOrAdmin);
+        if (!auth.Succeeded)
+            throw new ForbiddenException("Vain teoksen lisääjä tai ylläpitäjä voi lisätä jaksoja.");
 
         if (title.Type != TitleType.Series)
             throw new BusinessRuleException("Jaksoja voi lisätä vain sarjalle.");

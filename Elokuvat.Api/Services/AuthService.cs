@@ -43,6 +43,13 @@ public class AuthService(AppDbContext db, ITokenService tokens) : IAuthService
     private AuthResponse ToResponse(User user)
     {
         var (token, expires) = tokens.CreateToken(user);
-        return new AuthResponse { Token = token, ExpiresAt = expires };
+        return new AuthResponse
+        {
+            Token = token,
+            ExpiresAt = expires,
+            UserId = user.Id,
+            Username = user.Username,
+            Role = user.Role
+        };
     }
 }

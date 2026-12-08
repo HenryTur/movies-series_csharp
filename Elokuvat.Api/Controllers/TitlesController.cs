@@ -7,7 +7,7 @@ namespace Elokuvat.Api.Controllers;
 
 [ApiController]
 [Route("api/titles")]
-public class TitlesController(ITitleService titles, IEpisodeService episodes) : ControllerBase
+public class TitlesController(ITitleService titles, IEpisodeService episodes, ICastService cast) : ControllerBase
 {
     [HttpGet]
     public async Task<ActionResult<IReadOnlyList<TitleListItem>>> GetAll()
@@ -28,13 +28,26 @@ public class TitlesController(ITitleService titles, IEpisodeService episodes) : 
     [Authorize]
     [HttpPost("{id:int}/episodes")]
     public async Task<ActionResult<EpisodeDto>> AddEpisode(int id, CreateEpisodeRequest request)
-        => Ok(await episodes.AddAsync(id, request));
+        => Ok(await episodes.AddAsync(id, request, User));
 
     [Authorize]
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {
         await titles.DeleteAsync(id, User);
+        return NoContent();
+    }
+
+    [Authorize]
+    [HttpPost("{id:int}/cast")]
+    public async Task<ActionResult<CastDto>> AddCast(int id, AddCastRequest request)
+        => Ok(await cast.AddAsync(id, request, User));
+
+    [Authorize]
+    [HttpDelete("{id:int}/cast/{actorId:int}")]
+    public async Task<IActionResult> RemoveCast(int id, int actorId)
+    {
+        await cast.RemoveAsync(id, actorId, User);
         return NoContent();
     }
 }
