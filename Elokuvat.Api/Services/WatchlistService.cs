@@ -16,7 +16,7 @@ public class WatchlistService(AppDbContext db, IAuthorizationService authz) : IW
             .AsNoTracking()
             .Where(w => w.UserId == userId)
             .OrderBy(w => w.Title.Name)
-            .Select(w => new WatchlistItemDto(w.Id, w.TitleId, w.Title.Name, w.Status))
+            .Select(w => new WatchlistItemDto(w.Id, w.TitleId, w.Title.Name, w.Status, w.Title.Type, w.Title.ReleaseYear))
             .ToListAsync();
 
     public async Task<WatchlistItemDto> AddAsync(int userId, int titleId)
@@ -31,7 +31,7 @@ public class WatchlistService(AppDbContext db, IAuthorizationService authz) : IW
         db.WatchlistItems.Add(item);
         await db.SaveChangesAsync();
 
-        return new WatchlistItemDto(item.Id, title.Id, title.Name, item.Status);
+        return new WatchlistItemDto(item.Id, title.Id, title.Name, item.Status, title.Type, title.ReleaseYear);
     }
 
     public async Task<WatchlistItemDto> UpdateStatusAsync(int id, ClaimsPrincipal user, WatchStatus status)
@@ -47,7 +47,7 @@ public class WatchlistService(AppDbContext db, IAuthorizationService authz) : IW
         item.Status = status;
         await db.SaveChangesAsync();
 
-        return new WatchlistItemDto(item.Id, item.TitleId, item.Title.Name, item.Status);
+        return new WatchlistItemDto(item.Id, item.TitleId, item.Title.Name, item.Status, item.Title.Type, item.Title.ReleaseYear);
     }
 
     public async Task DeleteAsync(int id, ClaimsPrincipal user)

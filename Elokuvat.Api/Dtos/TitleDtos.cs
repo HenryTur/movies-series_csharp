@@ -33,7 +33,8 @@ public record CastDto(int ActorId, string ActorName, string CharacterName);
 
 public record TitleDetail(
     int Id, string Name, TitleType Type, int ReleaseYear, int? RuntimeMinutes,
-    List<string> Genres, List<EpisodeDto> Episodes, List<CastDto> Cast, double? Average);
+    List<string> Genres, List<EpisodeDto> Episodes, List<CastDto> Cast, double? Average,
+    int CreatedByUserId);
 
 public class TitleQuery
 {

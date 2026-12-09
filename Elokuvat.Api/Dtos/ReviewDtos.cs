@@ -8,4 +8,4 @@ public class CreateReviewRequest
     [StringLength(2000)] public string? Comment { get; set; }
 }
 
-public record ReviewDto(int Id, int Rating, string? Comment, string Username, DateTime CreatedAt);
+public record ReviewDto(int Id, int Rating, string? Comment, string Username, DateTime CreatedAt, int UserId);

@@ -29,7 +29,7 @@ public class ReviewsControllerTests
     public async Task Create_PassesTitleAndLoggedInUserToService()
     {
         var request = new CreateReviewRequest { Rating = 5, Comment = "Hyvä" };
-        var dto = new ReviewDto(1, 5, "Hyvä", "testi", DateTime.UtcNow);
+        var dto = new ReviewDto(1, 5, "Hyvä", "testi", DateTime.UtcNow, 7);
         _service.CreateAsync(3, _user, request).Returns(dto);
 
         var result = await _controller.Create(3, request);

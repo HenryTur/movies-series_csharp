@@ -160,5 +160,6 @@ public class TitleService(AppDbContext db, IAuthorizationService authz, IRatingS
         t.Episodes.OrderBy(e => e.SeasonNumber).ThenBy(e => e.EpisodeNumber)
             .Select(e => new EpisodeDto(e.Id, e.SeasonNumber, e.EpisodeNumber, e.Name, e.RuntimeMinutes)).ToList(),
         t.Roles.Select(r => new CastDto(r.ActorId, r.Actor.Name, r.CharacterName)).ToList(),
-        average);
+        average,
+        t.CreatedByUserId);
 }

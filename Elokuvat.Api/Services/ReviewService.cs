@@ -20,7 +20,7 @@ public class ReviewService(AppDbContext db, IAuthorizationService authz) : IRevi
             .AsNoTracking()
             .Where(r => r.TitleId == titleId)
             .OrderByDescending(r => r.CreatedAt)
-            .Select(r => new ReviewDto(r.Id, r.Rating, r.Comment, r.User.Username, r.CreatedAt))
+            .Select(r => new ReviewDto(r.Id, r.Rating, r.Comment, r.User.Username, r.CreatedAt, r.UserId))
             .ToListAsync();
     }
 
@@ -53,7 +53,7 @@ public class ReviewService(AppDbContext db, IAuthorizationService authz) : IRevi
         await db.SaveChangesAsync();
 
         var username = await db.Users.Where(u => u.Id == userId).Select(u => u.Username).FirstAsync();
-        return new ReviewDto(review.Id, review.Rating, review.Comment, username, review.CreatedAt);
+        return new ReviewDto(review.Id, review.Rating, review.Comment, username, review.CreatedAt, userId);
     }
 
     public async Task<ReviewDto> UpdateAsync(int reviewId, ClaimsPrincipal user, CreateReviewRequest request)
@@ -69,7 +69,7 @@ public class ReviewService(AppDbContext db, IAuthorizationService authz) : IRevi
         review.Comment = request.Comment;
         await db.SaveChangesAsync();
 
-        return new ReviewDto(review.Id, review.Rating, review.Comment, review.User.Username, review.CreatedAt);
+        return new ReviewDto(review.Id, review.Rating, review.Comment, review.User.Username, review.CreatedAt, review.UserId);
     }
 
     public async Task DeleteAsync(int reviewId, ClaimsPrincipal user)

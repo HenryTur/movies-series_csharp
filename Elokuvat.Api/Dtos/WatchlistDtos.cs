@@ -12,4 +12,4 @@ public class UpdateWatchStatusRequest
     public WatchStatus Status { get; set; }
 }
 
-public record WatchlistItemDto(int Id, int TitleId, string TitleName, WatchStatus Status);
+public record WatchlistItemDto(int Id, int TitleId, string TitleName, WatchStatus Status, TitleType Type, int ReleaseYear);
